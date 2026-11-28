@@ -88,7 +88,6 @@
             label5.Size = new Size(49, 15);
             label5.TabIndex = 4;
             label5.Text = "Знижка";
-            label5.Click += label5_Click;
             // 
             // textBox1
             // 
@@ -96,11 +95,9 @@
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(100, 23);
             textBox1.TabIndex = 5;
-            textBox1.TextChanged += textBox1_TextChanged;
-            textBox1.KeyDown += textBox1_KeyUp;
+            textBox1.KeyDown += Field_KeyDown;
             textBox1.KeyPress += textBox1_KeyPress;
-            textBox1.KeyUp += textBox1_KeyUp;
-            textBox1.Leave += textBox1_Leave;
+            textBox1.Leave += RequiredField_Leave;
             // 
             // textBox2
             // 
@@ -108,11 +105,9 @@
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(100, 23);
             textBox2.TabIndex = 6;
-            textBox2.TextChanged += textBox2_TextChanged;
-            textBox2.KeyDown += textBox1_KeyUp;
+            textBox2.KeyDown += Field_KeyDown;
             textBox2.KeyPress += textBox2_KeyPress;
-            textBox2.KeyUp += textBox1_KeyUp;
-            textBox2.Leave += textBox1_Leave;
+            textBox2.Leave += RequiredField_Leave;
             // 
             // textBox3
             // 
@@ -120,10 +115,9 @@
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(100, 23);
             textBox3.TabIndex = 7;
-            textBox3.KeyDown += textBox1_KeyUp;
+            textBox3.KeyDown += Field_KeyDown;
             textBox3.KeyPress += textBox3_KeyPress;
-            textBox3.KeyUp += textBox1_KeyUp;
-            textBox3.Leave += textBox1_Leave;
+            textBox3.Leave += RequiredField_Leave;
             // 
             // textBox4
             // 
@@ -131,11 +125,9 @@
             textBox4.Name = "textBox4";
             textBox4.Size = new Size(100, 23);
             textBox4.TabIndex = 8;
-            textBox4.TextChanged += textBox4_TextChanged;
-            textBox4.KeyDown += textBox1_KeyUp;
+            textBox4.KeyDown += Field_KeyDown;
             textBox4.KeyPress += textBox4_KeyPress;
-            textBox4.KeyUp += textBox1_KeyUp;
-            textBox4.Leave += textBox1_Leave;
+            textBox4.Leave += RequiredField_Leave;
             // 
             // textBox5
             // 
@@ -143,9 +135,8 @@
             textBox5.Name = "textBox5";
             textBox5.Size = new Size(100, 23);
             textBox5.TabIndex = 9;
-            textBox5.KeyDown += textBox1_KeyUp;
+            textBox5.KeyDown += Field_KeyDown;
             textBox5.KeyPress += textBox5_KeyPress;
-            textBox5.KeyUp += textBox1_KeyUp;
             textBox5.Leave += textBox5_Leave;
             // 
             // textBox6
@@ -207,7 +198,6 @@
             Controls.Add(label1);
             Name = "Form1";
             Text = "Form1";
-            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }
