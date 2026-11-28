@@ -19,6 +19,7 @@ namespace Lb_8
         public Form1()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
             textBox5.MaxLength = MaxDiscountDigits;
         }
 
